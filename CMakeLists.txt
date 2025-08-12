@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.10)
+project(InfotecTest)
+add_executable(chat main.cpp)
+target_link_libraries(chat PRIVATE pthread)
+target_compile_features(chat PRIVATE cxx_std_11)
